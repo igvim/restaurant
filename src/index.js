@@ -9,15 +9,15 @@ const content = document.querySelector("#content");
 
 homeButton.addEventListener("click", () => {
   content.innerHTML = "";
-  loadHome();
+  loadHome(content);
 });
 
 menuButton.addEventListener("click", () => {
   content.innerHTML = "";
-  loadMenu();
+  loadMenu(content);
 });
 
 aboutButton.addEventListener("click", () => {
   content.innerHTML = "";
-  loadAbout();
+  loadAbout(content);
 });

@@ -1,5 +1,4 @@
-export const loadHome = () => {
-  const container = document.querySelector("#content");
+export const loadHome = (container) => {
   const restaurantName = document.createElement("p");
   restaurantName.textContent = "Julio's";
   const descriptor = document.createElement("p");

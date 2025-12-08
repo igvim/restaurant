@@ -1,5 +1,4 @@
-export const loadMenu = () => {
-  const container = document.querySelector("#content");
+export const loadMenu = (container) => {
   const menuList = document.createElement("ul");
   container.appendChild(menuList);
   const menuItems = [
